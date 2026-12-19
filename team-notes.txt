@@ -1,3 +1,4 @@
 Campus Events team notes (ACTS)
 
 A: Repository created. We will add one short note each.
+B: Suggested home-page events list: name, date, venue.
