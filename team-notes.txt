@@ -5,3 +5,4 @@ B: Suggested home-page events list: name, date, venue.
 C: Registration form needs a clear thank-you message.
 A: Midway update — keep notes short and use one line per person.
 D: Event detail page should show date and venue together.
+E: Add a short FAQ link on the home page.
