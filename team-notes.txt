@@ -3,3 +3,4 @@ Campus Events team notes (ACTS)
 A: Repository created. We will add one short note each.
 B: Suggested home-page events list: name, date, venue.
 C: Registration form needs a clear thank-you message.
+A: Midway update — keep notes short and use one line per person.
